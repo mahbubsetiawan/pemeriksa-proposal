@@ -1,7 +1,7 @@
 name = "pemeriksa-proposal"
 main = "index.js"
 compatibility_date = "2026-11-01"
-workers_dev = true
+workers_dev = false
 preview_urls = false
 
 [vars]
