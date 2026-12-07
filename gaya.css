@@ -305,3 +305,5 @@ dialog p { margin:.4rem 0; }
 .unsur-baris:nth-of-type(3n) .unsur-huruf { background:var(--kuning-bg); color:#6b4a00; }
 .kaki { background:var(--samping); }
 .tautan-modul { color:var(--aksen); font-weight:600; }
+#dialog-resmi { border-top:6px solid var(--koral); }
+#dialog-resmi .tegas { font-weight:600; color:var(--koral); font-size:1.05rem; }

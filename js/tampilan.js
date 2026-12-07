@@ -716,6 +716,13 @@ function bukaGerbangMasuk() {
   $('#masuk-nama').focus();
 }
 
+/** Pemberitahuan "bukan dokumen resmi": muncul setiap kali situs dibuka (sekali per sesi peramban). */
+function tampilkanPerhatian() {
+  const dlg = $('#dialog-resmi');
+  dlg.addEventListener('close', () => sessionStorage.setItem('perhatian-dibaca', '1'));
+  if (!sessionStorage.getItem('perhatian-dibaca')) dlg.showModal();
+}
+
 function pasangDialog() {
   $('#ganti-identitas').addEventListener('click', () => { $('#dialog-tentang').close(); bukaGerbangMasuk(); });
   $('#buka-tentang').addEventListener('click', () => { tampilkanIdentitas(); $('#dialog-tentang').showModal(); });
@@ -757,6 +764,7 @@ async function mulai() {
   pasangMenu();
   pasangDialog();
   if (GERBANG_SAAT_BUKA && SUNGGUHAN && !ambilIdentitas()) bukaGerbangMasuk();
+  tampilkanPerhatian();
   pasangLaporan();
   pasangHapusDraf();
   document.addEventListener('input', () => { perbaruiProgres(); jadwalSimpan(); });
