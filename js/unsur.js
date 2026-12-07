@@ -64,18 +64,18 @@ export const UNSUR = {
       'Menerjemahkan formula STARE dari Latar Belakang menjadi alur visual, dari makro ke mikro.',
       'Pada kotak Review, yang dibenturkan adalah nama pendekatan atau teorinya, bukan detail temuan datanya, agar bagan tetap bersih dan langsung menonjolkan letak kebaruan (novelty) penelitian Anda.'
     ],
-    // Contoh dari Panduan Struktur Penulisan Skripsi (kasus Kungkum Pengging dan Sartre); kotak Situation
-    // diganti situasi nyata seperti pada modul (keputusan penulis, 7 Desember 2026).
+    // Contoh kasus Kungkum Pengging dan Sartre; isinya sama dengan bagan pada modul
+    // (keputusan penulis, 7 Desember 2026).
     bagan: {
       judul: 'Contoh bagan kerangka pemikiran (kasus Kungkum Pengging, Sartre)',
       langkah: [
-        { label: 'Situation / Makro', isi: 'Ritual kungkum masih dijalankan di umbul wilayah Banyudono, Boyolali, dan bernilai ekonomi' },
-        { label: 'Target / Meso', isi: 'Fenomena bertahannya Tradisi Kungkum malam hari di Umbul Pengging, Boyolali' },
+        { label: 'Situation / Makro', isi: 'Ritual kungkum masih dijalankan dan bernilai ekonomi' },
+        { label: 'Target / Meso', isi: 'Bertahannya Tradisi Kungkum malam hari di Umbul Pengging, Boyolali' },
         { sejajar: [
-          { label: 'Kajian terdahulu (Review)', isi: 'Pendekatan sosiologis dan antropologis', rincian: ['Hanya berfokus pada fungsionalisme mitos dan ekonomi; gagal memotret otonomi eksistensial pelaku'] },
-          { label: 'Pisau analisis (Approach)', isi: 'Teori Eksistensialisme Jean-Paul Sartre', rincian: ['Konsep teori:', '1. Kesadaran otentik', '2. Kebebasan radikal', '3. Bad faith (itikad buruk)'] }
+          { label: 'Kajian terdahulu (Review)', isi: 'Pendekatan mitos, fungsi, dan keagamaan', rincian: ['Belum memotret pelaku sebagai subjek yang memilih'] },
+          { label: 'Pisau analisis (Approach)', isi: 'Eksistensialisme Sartre', rincian: ['Konsep teori:', '1. Kesadaran otentik', '2. Kebebasan radikal', '3. Bad faith (itikad buruk)'] }
         ] },
-        { label: 'Ends / Muara', isi: 'Mengungkap konstruksi kebebasan otentik dan dinamika bad faith dalam komodifikasi spiritual pelaku Tradisi Kungkum Pengging' }
+        { label: 'Ends / Muara', isi: 'Konstruksi kebebasan otentik dan dinamika bad faith dalam komodifikasi spiritual pelaku Tradisi Kungkum' }
       ]
     }
   },
@@ -88,7 +88,7 @@ export const UNSUR = {
   },
   'metode-sumber': {
     kelompok: [{ baris: [
-      ['P', 'Data Primer', 'Data utama yang direkam langsung peneliti dari tangan pertama, misalnya informan di lapangan.'],
+      ['P', 'Data Primer', 'Data utama dari tangan pertama: informan di lapangan, atau teks utama pada penelitian pustaka.'],
       ['S', 'Data Sekunder', 'Data pendukung yang sudah diolah atau diterbitkan pihak lain: arsip, monografi desa, buku, jurnal.']
     ] }]
   },
@@ -110,12 +110,12 @@ export const UNSUR = {
       kepala: ['Fokus masalah (konsep)', 'Kategori analitik', 'Indikator', 'Sumber data', 'Teknik pengumpulan data'],
       contoh: [
         { judul: 'Contoh penelitian lapangan', baris: [
-          ['Konstruksi kebebasan radikal dan kesadaran otentik pelaku Kungkum', 'Kesadaran dan pilihan bebas subjek (being-for-itself)', 'Pilihan sadar subjek, bukan sekadar rutinitas atau mekanis', 'Pelaku Kungkum, Pemandu Ritual', 'Wawancara, Observasi'],
-          ['Dinamika itikad buruk (bad faith) dalam komodifikasi spiritual', 'Penyangkalan tanggung jawab atas pilihan (bad faith)', 'Pelaku menyalahkan takdir atau mitos; ritual bergeser menjadi transaksional', 'Juru Kunci, Pelaku', 'Wawancara, Dokumentasi']
+          ['Kebebasan radikal dan kesadaran otentik', 'Pengakuan atas pilihan sendiri', 'Ujaran tentang alasan memilih; tindakan yang tidak sekadar rutin', 'Pelaku, pemandu', 'Wawancara, observasi'],
+          ['Itikad buruk dalam komodifikasi', 'Penyangkalan tanggung jawab', 'Ujaran yang melimpahkan pada mitos; transaksi jasa; papan tarif', 'Pelaku, juru kunci, pengelola', 'Wawancara, dokumentasi']
         ] },
         { judul: 'Contoh penelitian pustaka', baris: [
-          ['Fungsi dan batas akal sebagai sumber pengetahuan', 'Kedudukan akal dalam memperoleh pengetahuan', 'Pernyataan yang menyebut kemampuan akal dan titik ia berhenti', 'Misykat al-Anwar (primer); kajian tentang al-Ghazali (sekunder)', 'Dokumentasi (pembacaan kritis)'],
-          ['Peran cahaya (nur) dalam pengetahuan', 'Perumpamaan cahaya untuk menjelaskan pengetahuan', 'Istilah dan perumpamaan cahaya yang dipakai dalam teks', 'Misykat al-Anwar (primer)', 'Dokumentasi (pembacaan kritis)']
+          ['Konstruksi sumber dan batas pengetahuan akal', 'Akal sebagai sumber pengetahuan; batas jangkauan akal', 'Uraian akal sebagai cahaya rohani; perbandingan akal dan pancaindra; keterbatasan akal', 'Misykat al-Anwar', 'Dokumentasi (kartu data)'],
+          ['Validitas pengetahuan akal', 'Penghalang dan penguji validitas', 'Peran wahm dan khayal; kebutuhan cahaya Alquran dan syariat; analogi mata dan cahaya matahari', 'Misykat; Munqidz dan Ihya (pembanding)', 'Dokumentasi (kartu data)']
         ] }
       ]
     },
@@ -140,10 +140,16 @@ export const UNSUR = {
     ]
   },
   'metode-triangulasi': {
-    kelompok: [{ baris: [
-      ['S', 'Triangulasi Sumber', 'Mengecek data yang sama ke narasumber atau informan yang berbeda.'],
-      ['T', 'Triangulasi Teknik', 'Mengecek data yang sama dengan alat atau teknik berbeda (wawancara diuji dengan dokumen atau observasi).']
-    ] }]
+    kelompok: [
+      { judul: 'Penelitian lapangan', baris: [
+        ['S', 'Triangulasi Sumber', 'Mengecek data yang sama ke narasumber atau informan yang berbeda.'],
+        ['T', 'Triangulasi Teknik', 'Mengecek data yang sama dengan alat atau teknik berbeda (wawancara diuji dengan dokumen atau observasi).']
+      ] },
+      { judul: 'Penelitian pustaka', baris: [
+        ['S', 'Triangulasi Sumber', 'Uraian yang sama dicek pada karya lain tokoh dan kajian sekunder.'],
+        ['T', 'Triangulasi Teknik', 'Kesimpulan diuji ulang pada kutipan asal di kartu data dan terjemahan lain.']
+      ] }
+    ]
   },
   sistematika: {
     kelompok: [{ baris: [
