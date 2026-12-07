@@ -7,7 +7,7 @@ Aplikasi ini bantuan awal, bukan penilaian final. Acuannya panduan struktur penu
 ## Cara kerja
 
 - Pemeriksaan berbasis aturan (jumlah rumusan, kata tanya, jumlah tujuan, kata kerja tujuan) berjalan di perangkat, tanpa internet dan tanpa AI.
-- Pemeriksaan makna oleh AI dikirim lewat Worker perantara (`worker/`) ke Claude API. Pemeriksaan ini memerlukan kode akses kelas dan persetujuan pengguna. Server perantara tidak menyimpan tulisan.
+- Pemeriksaan makna oleh AI dikirim lewat Worker perantara (`worker/`) ke Claude API. Pemeriksaan ini memerlukan kode akses kelas dan persetujuan pengguna. Setiap pemeriksaan makna yang berhasil disimpan: salinan tulisan yang dikirim, hasilnya, serta nama dan NIM, disimpan oleh Dr. Mahbub Setiawan untuk menguji dan memperbaiki aplikasi. Isian di perangkat dapat dihapus dari aplikasi; untuk meminta penghapusan salinan yang sudah tersimpan, hubungi Dr. Mahbub Setiawan.
 - Aplikasi dapat dipasang di layar utama (PWA).
 
 ## Menjalankan di komputer sendiri

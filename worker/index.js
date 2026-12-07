@@ -61,7 +61,7 @@ Petunjuk membaca tujuan penelitian (dari panduan penulisan):
 
 const HINT_A = `
 Petunjuk membaca latar belakang (rumus STARE dari panduan penulisan):
-- S Situation: memotret peta besar fenomena atau konteks umum secara makro.
+- S Situation: memotret situasi nyata sebagai titik tolak: apa yang terjadi, di mana atau pada siapa, kapan, dan dari mana diketahui. Definisi, konsep, atau pernyataan umum tanpa peristiwa atau data tidak memenuhi (jawab belum). Sumber boleh disebut dalam kalimat, kurung, atau catatan kaki. Bila situasinya nyata tetapi sumbernya tidak terlihat, jawab tidak_yakin (bukan belum), sebab catatan kaki dapat hilang saat teks ditempel. Waktu atau tempat yang tersirat dari sumbernya dapat diterima.
 - T Target: menjelaskan lokus lapangan atau teks yang menjadi target bidik dan alasan mengapa mendesak diteliti.
 - A Approach: mengenalkan perspektif teori atau filsafat sebagai pisau bedah beserta relevansi awalnya.
 - R Review: cuplikan singkat keterbatasan fokus peneliti terdahulu (celah penelitian).

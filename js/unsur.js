@@ -8,7 +8,7 @@ export const UNSUR = {
   latar: {
     label: 'STARE',
     kelompok: [{ baris: [
-      ['S', 'Situation (Konteks Umum)', 'Memotret peta besar fenomena keberagamaan, nalar beragama, atau krisis pemikiran kontemporer secara makro.'],
+      ['S', 'Situation (Konteks Umum)', 'Memotret situasi nyata tentang fenomena keberagamaan atau pemikiran: apa yang terjadi, di mana atau pada siapa, kapan, dan dari mana diketahui. Bukan definisi atau konsep.'],
       ['T', 'Target (Urgensi Objek Material)', 'Menjelaskan lokus lapangan atau teks yang menjadi target bidik dan mengapa objek ini mendesak diteliti.'],
       ['A', 'Approach (Objek Formal/Perspektif)', 'Mengenalkan sudut pandang teori atau filsafat sebagai pisau bedah beserta relevansi awalnya.'],
       ['R', 'Review (Intipan Celah)', 'Menampilkan cuplikan singkat keterbatasan fokus peneliti terdahulu (research gap).'],
@@ -37,11 +37,11 @@ export const UNSUR = {
   tinjauan: {
     label: 'CAP-G',
     kelompok: [{ baris: [
-      ['C', 'Classification (paragraf 1)', 'Mengelompokkan literatur terdahulu menurut kesamaan tema, metode, dan temuan.'],
-      ['A', 'Analysis of Contrast (paragraf 2)', 'Membenturkan dan membandingkan, mencari titik temu dan perbedaan tajam antar-literatur.'],
-      ['PG', 'Position and Gap Filling (paragraf 3)', 'Menegaskan celah akademik yang tersisa dan posisi kontribusi orisinal peneliti.']
+      ['C', 'Classification (unsur 1)', 'Mengelompokkan literatur terdahulu menurut kesamaan tema, metode, dan temuan.'],
+      ['A', 'Analysis of Contrast (unsur 2)', 'Membenturkan dan membandingkan, mencari titik temu dan perbedaan tajam antar-literatur.'],
+      ['PG', 'Position and Gap Filling (unsur 3)', 'Menegaskan celah akademik yang tersisa dan posisi kontribusi orisinal peneliti.']
     ] }],
-    catatan: ['Pembagian paragraf bebas. Tulis sebagai sintesis, bukan daftar penelitian satu per satu.']
+    catatan: ['Satu unsur tidak harus satu paragraf. Tulis sebagai sintesis, bukan daftar penelitian satu per satu.']
   },
   landasan: {
     label: 'D-K-R',
@@ -54,7 +54,7 @@ export const UNSUR = {
   kerangka: {
     label: 'Deduktif',
     kelompok: [{ baris: [
-      ['1', 'Situation (kotak atas)', 'Panggung masalah makro atau krisis umum.'],
+      ['1', 'Situation (kotak atas)', 'Situasi nyata yang menjadi titik tolak, bukan konsep abstrak.'],
       ['2', 'Target (kotak tengah)', 'Lokus nyata fenomena tersebut.'],
       ['3', 'Approach (kotak kiri atau kanan)', 'Teori atau konsep yang dibawa peneliti.'],
       ['4', 'Review (kotak sintesis)', 'Kritik kelemahan pendekatan terdahulu untuk menunjukkan celah penelitian.'],
@@ -64,11 +64,12 @@ export const UNSUR = {
       'Menerjemahkan formula STARE dari Latar Belakang menjadi alur visual, dari makro ke mikro.',
       'Pada kotak Review, yang dibenturkan adalah nama pendekatan atau teorinya, bukan detail temuan datanya, agar bagan tetap bersih dan langsung menonjolkan letak kebaruan (novelty) penelitian Anda.'
     ],
-    // Contoh dari Panduan Struktur Penulisan Skripsi (kasus Kungkum Pengging dan Sartre).
+    // Contoh dari Panduan Struktur Penulisan Skripsi (kasus Kungkum Pengging dan Sartre); kotak Situation
+    // diganti situasi nyata seperti pada modul (keputusan penulis, 7 Desember 2026).
     bagan: {
       judul: 'Contoh bagan kerangka pemikiran (kasus Kungkum Pengging, Sartre)',
       langkah: [
-        { label: 'Situation / Makro', isi: 'Krisis otentisitas manusia modern dan alienasi masyarakat industri' },
+        { label: 'Situation / Makro', isi: 'Ritual kungkum masih dijalankan di umbul wilayah Banyudono, Boyolali, dan bernilai ekonomi' },
         { label: 'Target / Meso', isi: 'Fenomena bertahannya Tradisi Kungkum malam hari di Umbul Pengging, Boyolali' },
         { sejajar: [
           { label: 'Kajian terdahulu (Review)', isi: 'Pendekatan sosiologis dan antropologis', rincian: ['Hanya berfokus pada fungsionalisme mitos dan ekonomi; gagal memotret otonomi eksistensial pelaku'] },

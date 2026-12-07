@@ -3,12 +3,12 @@
     "id": "A1",
     "bagian": "A",
     "jenis": "ai",
-    "kriteria": "Situation: memotret peta besar fenomena atau konteks umum secara makro",
+    "kriteria": "Situation: memotret situasi nyata bersumber (apa yang terjadi, di mana atau pada siapa, kapan, dan dari mana diketahui), bukan definisi atau konsep",
     "tingkat": "wajib",
     "rujukan": "Panduan Bab I.A",
     "bagian_panduan": "Bab I.A, Rumus STARE",
-    "dasar": "\"S - Situation (Konteks Umum): Memotret peta besar fenomena keberagamaan, nalar beragama, atau krisis pemikiran kontemporer secara makro.\"",
-    "pesan_gagal": "Konteks umum (peta besar fenomena) belum tampak di latar belakang."
+    "dasar": "\"S - Situation (Konteks Umum): Memotret peta besar fenomena keberagamaan, nalar beragama, atau krisis pemikiran kontemporer secara makro.\" Keputusan penulis (7 Desember 2026): peta besar itu harus berupa situasi nyata bersumber, bukan definisi atau konsep.",
+    "pesan_gagal": "Situasi nyata bersumber (apa, di mana atau pada siapa, kapan, dari mana diketahui) belum tampak. Definisi atau konsep saja belum memenuhi."
   },
   {
     "id": "A2",
