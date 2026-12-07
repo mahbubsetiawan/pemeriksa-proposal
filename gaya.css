@@ -307,3 +307,11 @@ dialog p { margin:.4rem 0; }
 .tautan-modul { color:var(--aksen); font-weight:600; }
 #dialog-resmi { border-top:6px solid var(--koral); }
 #dialog-resmi .tegas { font-weight:600; color:var(--koral); font-size:1.05rem; }
+
+/* Tombol aksi tiap bagian: ketiganya tampak sebagai tombol, dengan warna berbeda. */
+.aksi { gap:.6rem; }
+.aksi button { font-weight:600; border:1.5px solid transparent; border-radius:99px; padding:.5rem 1.4rem; box-shadow:0 2px 5px rgba(24,59,58,.12); }
+.aksi button.contoh { background:var(--kuning); color:var(--teks); }
+.aksi button.contoh:hover { background:#f5b21f; color:var(--teks); }
+.aksi button.kosongkan { background:var(--putih); border-color:var(--koral); color:var(--koral); }
+.aksi button.kosongkan:hover { background:var(--koral-bg); color:var(--koral-hover); }
