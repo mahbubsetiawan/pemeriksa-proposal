@@ -454,8 +454,8 @@ const CONTOH_H = [
 ].join('\n\n');
 
 const CONTOH_E = [
-  'Penelitian terdahulu dapat dikelompokkan menurut fokusnya. Nuraini meneliti mitos dan maknanya di Umbul Sungsang dengan pendekatan fenomenologis. Hutama menguraikan prosesi, simbol sesaji, dan manfaat ritual di Umbul Tirtamarta. Setyaningsih membaca makna kungkum di Umbul Nyai Kendat menurut agama Hindu dengan teori fungsi dan simbol.',
-  'Ketiganya memandang kungkum sebagai ritual bermakna, tetapi berbeda lensa: mitos, fungsi dan manfaat, serta ajaran keagamaan. Pelaku terutama hadir sebagai pemegang makna bersama, belum sebagai subjek yang memilih dan bertanggung jawab atas pilihannya.',
+  'Penelitian terdahulu tentang kungkum di Boyolali dapat dikelompokkan menurut tema, metode, dan temuannya. Dari segi tema, terdapat kajian mitos (Nuraini di Umbul Sungsang), kajian prosesi dan simbol (Hutama di Umbul Tirtamarta), serta kajian makna keagamaan (Setyaningsih di Umbul Nyai Kendat menurut agama Hindu). Dari segi metode, Nuraini dan Hutama sama-sama mengumpulkan data lapangan melalui observasi, wawancara, dan dokumentasi, dengan Nuraini memakai pendekatan fenomenologis, sedangkan Setyaningsih membaca ritual dengan konsep fungsi dan simbol. Dari segi temuan, kungkum dipahami sebagai sarana memohon hajat dan menyucikan diri (Nuraini), bentuk doa melalui simbol sesaji yang bermanfaat secara spiritual dan ekonomi (Hutama), serta jalan penyatuan Atman dengan Brahman (Setyaningsih).',
+  'Ketiganya bertemu pada satu titik, yaitu kungkum dipahami sebagai laku yang bermakna dan bermanfaat bagi pelakunya. Perbedaannya terletak pada sumber makna itu: Nuraini mencarinya pada mitos, Hutama pada simbol dan manfaat ritual, sedangkan Setyaningsih pada ajaran Hindu. Meskipun demikian, pelaku terutama hadir sebagai pemegang makna bersama, belum sebagai subjek yang memilih dan bertanggung jawab atas pilihannya.',
   'Penelitian ini menempati celah tersebut dengan membaca pengalaman pelaku melalui Eksistensialisme Sartre, khususnya kebebasan, kesadaran otentik, dan itikad buruk.'
 ].join('\n\n');
 const CONTOH_F = {
