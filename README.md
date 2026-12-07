@@ -2,12 +2,12 @@
 
 Alat bantu belajar untuk memeriksa rumusan masalah (bagian B) dan tujuan penelitian (bagian C) pada proposal skripsi model analisis-teoretis. Aplikasi menyebut kriteria yang sudah dan belum terpenuhi, disertai kutipan tulisan sebagai bukti. Aplikasi tidak menulis ulang tulisan Anda.
 
-Aplikasi ini bantuan awal, bukan penilaian final. Acuannya panduan struktur penulisan skripsi yang disusun Dr. Mahbub Setiawan sebagai alat bantu belajar; panduan itu bukan dokumen resmi fakultas atau program studi, dan pembimbing tetap menjadi rujukan akhir.
+Aplikasi ini bantuan awal, bukan penilaian final. Acuannya panduan struktur penulisan skripsi yang disusun Dr. Mahbub Setiawan, M.P.I., sebagai alat bantu belajar; panduan itu bukan dokumen resmi fakultas atau program studi, dan pembimbing tetap menjadi rujukan akhir.
 
 ## Cara kerja
 
 - Pemeriksaan berbasis aturan (jumlah rumusan, kata tanya, jumlah tujuan, kata kerja tujuan) berjalan di perangkat, tanpa internet dan tanpa AI.
-- Pemeriksaan makna oleh AI dikirim lewat Worker perantara (`worker/`) ke Claude API. Pemeriksaan ini memerlukan kode akses kelas dan persetujuan pengguna. Setiap pemeriksaan makna yang berhasil disimpan: salinan tulisan yang dikirim, hasilnya, serta nama dan NIM, disimpan oleh Dr. Mahbub Setiawan untuk menguji dan memperbaiki aplikasi. Isian di perangkat dapat dihapus dari aplikasi; untuk meminta penghapusan salinan yang sudah tersimpan, hubungi Dr. Mahbub Setiawan.
+- Pemeriksaan makna oleh AI dikirim lewat Worker perantara (`worker/`) ke Claude API. Pemeriksaan ini memerlukan kode akses kelas dan persetujuan pengguna. Setiap pemeriksaan makna yang berhasil disimpan: salinan tulisan yang dikirim, hasilnya, serta nama dan NIM, disimpan oleh Dr. Mahbub Setiawan, M.P.I., untuk menguji dan memperbaiki aplikasi. Isian di perangkat dapat dihapus dari aplikasi; untuk meminta penghapusan salinan yang sudah tersimpan, hubungi Dr. Mahbub Setiawan, M.P.I.
 - Aplikasi dapat dipasang di layar utama (PWA).
 
 ## Menjalankan di komputer sendiri

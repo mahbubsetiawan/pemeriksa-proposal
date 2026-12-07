@@ -13,7 +13,7 @@
   --koral:#c2461f; --koral-hover:#a63a18; --koral-bg:#fde6dd; --kuning:#ffc23c; --kuning-bg:#ffe7b8;
   --baik:#1f6f45; --baik-bg:#e4f3ea; --buruk:#a8322a; --buruk-bg:#fbeae8;
   --waspada:#7f5a00; --waspada-bg:#fff4d6; --netral:#566577; --netral-bg:#eef1f4;
-  --header:#183b3a; --tinggi-atas:66px; --bar-bawah:62px;
+  --header:#183b3a; --tinggi-atas:82px; --bar-bawah:62px;
   --sans:"Inter",ui-sans-serif,system-ui,"Segoe UI",Roboto,sans-serif;
   --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
 }
@@ -167,7 +167,7 @@ dialog p { margin:.4rem 0; }
 @media (max-width:860px) {
   .app { grid-template-columns:minmax(0,1fr); grid-template-rows:auto 1fr auto; grid-template-areas:"atas" "kerja" "kaki"; padding-bottom:calc(var(--bar-bawah) + env(safe-area-inset-bottom)); }
   .atas { padding:.5rem 1rem; }
-  .deskripsi, .lencana-atas, .kredit-afiliasi { display:none; }
+  .deskripsi, .lencana-atas { display:none; }
   .tombol-atas .teks { display:none; }
   .tombol-atas { width:38px; padding:0; justify-content:center; border-radius:10px; background:transparent; }
   .progres { display:none; }
@@ -237,7 +237,9 @@ dialog p { margin:.4rem 0; }
 /* ---------- header tetap satu-dua baris pada lebar menengah ---------- */
 .merek h1, .kredit { white-space:nowrap; }
 .kanan-atas { flex:none; }
-@media (max-width:1180px) { .lencana-atas, .kredit-afiliasi { display:none; } }
+@media (max-width:1180px) { .lencana-atas { display:none; } }
+.kredit-afiliasi { display:block; overflow:hidden; text-overflow:ellipsis; }
+@media (max-width:430px) { .kredit-afiliasi { font-size:.62rem; white-space:normal; } }
 .merek > div { min-width:0; }
 .merek h1, .kredit { overflow:hidden; text-overflow:ellipsis; }
 

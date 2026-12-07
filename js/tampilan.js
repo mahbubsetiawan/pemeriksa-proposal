@@ -269,7 +269,7 @@ const CATATAN_LAPORAN = 'Bantuan awal berdasarkan Panduan Struktur Penulisan Skr
 
 function teksLaporan(entri) {
   const baris = ['PEMERIKSA PROPOSAL SKRIPSI AFI', `Hasil pemeriksaan awal, ${tanggalHariIni()}`,
-    'Dikembangkan dan diuji oleh Dr. Mahbub Setiawan, Prodi AFI, UIN Raden Mas Said Surakarta.', CATATAN_LAPORAN, ''];
+    'Dikembangkan dan diuji oleh Dr. Mahbub Setiawan, M.P.I., Prodi AFI, UIN Raden Mas Said Surakarta.', CATATAN_LAPORAN, ''];
   for (const e of entri) {
     const r = ringkasBagian(e.hasil);
     baris.push(`${e.judul}${r.dinilai ? ` (${r.baik} dari ${r.dinilai} kriteria yang dinilai sudah baik)` : ''}`);
@@ -293,7 +293,7 @@ function isiAreaCetak(entri) {
   area.replaceChildren();
   area.append(el('h1', '', 'Pemeriksa Proposal Skripsi AFI'),
     el('p', 'meta', `Hasil pemeriksaan awal, ${tanggalHariIni()}`),
-    el('p', 'meta', 'Dikembangkan dan diuji oleh Dr. Mahbub Setiawan, Prodi AFI, UIN Raden Mas Said Surakarta.'),
+    el('p', 'meta', 'Dikembangkan dan diuji oleh Dr. Mahbub Setiawan, M.P.I., Prodi AFI, UIN Raden Mas Said Surakarta.'),
     el('p', 'meta', CATATAN_LAPORAN));
   for (const e of entri) {
     const r = ringkasBagian(e.hasil);
@@ -669,6 +669,8 @@ function pasangMenu() {
 
 /* ---------- identitas pengguna (nama dan NIM) ---------- */
 const KUNCI_IDENTITAS = 'identitas-v1';
+// Dimatikan sementara atas permintaan penulis; ubah ke true agar jendela Masuk muncul lagi saat aplikasi dibuka.
+const GERBANG_SAAT_BUKA = false;
 
 function ambilIdentitas() {
   try {
@@ -754,7 +756,7 @@ async function mulai() {
   pasangUnsur();
   pasangMenu();
   pasangDialog();
-  if (SUNGGUHAN && !ambilIdentitas()) bukaGerbangMasuk();
+  if (GERBANG_SAAT_BUKA && SUNGGUHAN && !ambilIdentitas()) bukaGerbangMasuk();
   pasangLaporan();
   pasangHapusDraf();
   document.addEventListener('input', () => { perbaruiProgres(); jadwalSimpan(); });
